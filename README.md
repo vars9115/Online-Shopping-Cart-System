@@ -1,0 +1,2 @@
+# Online Shopping Cart System
+Online Shopping Cart System is a Java application that uses HashMap and ArrayList/Collections to manage products and customer carts. Users can view products, add items with quantities, check cart contents, and calculate the total bill. The system provides an easy-to-use menu-driven interface and demonstrates efficient data storage and retrieval using Java Collections Framework.
